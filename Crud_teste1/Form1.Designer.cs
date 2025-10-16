@@ -198,11 +198,12 @@
             this.label4.BackColor = System.Drawing.Color.PaleVioletRed;
             this.label4.Font = new System.Drawing.Font("Mongolian Baiti", 26.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(344, 9);
+            this.label4.Location = new System.Drawing.Point(344, 18);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(113, 37);
             this.label4.TabIndex = 12;
             this.label4.Text = "CRUD";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // button2
             // 
